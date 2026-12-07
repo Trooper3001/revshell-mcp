@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+# runtime state
+.cli*.sock
+.last_port
+.http_port
+downloads/*
+!downloads/.gitkeep
+payloads/*
+!payloads/.gitkeep
